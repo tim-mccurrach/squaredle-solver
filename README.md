@@ -29,8 +29,8 @@ hold any word consisting of English letters. And we can give each node a Boolean
   For comparison, finding a word in an unsorted list would take `O(n)` time, and `O(logn)` time in a sorted one - n being the total number of words stored.
   A hashtable would theoretically do it in `O(1)`, but in practice would be inefficient for the huge volume of data, due to collisions and chaining.
   
- I used the corpus of words from https://github.com/dwyl/english-words/, with all words below 4 letters removed 
- (because Squaredle only accepts words that are 4 letters or longer).
+ I used a Scrabble word corpus (TWL06), with all words below 3 letters removed.
+ (Squaredle previously only accepted words of 4 letters or longer, but now also accepts 3 letter words.)
   
  ### Traversing the game board
  
