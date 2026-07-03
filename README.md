@@ -63,6 +63,26 @@ hold any word consisting of English letters. And we can give each node a Boolean
   - `graph.js` : Stores the hard-coded directional information for each of the 3 possible board sizes.
 
 
+  ## Hosting your own copy with GitHub Pages
+
+  Because the entire solver runs client-side (just HTML and JavaScript, with no backend or build step), you can publish your own copy for free using [GitHub Pages](https://pages.github.com/). Once published, the site is available to you (and anyone with the link) at a `github.io` URL.
+
+  1. **Get the code into your own repository.** Either [fork this repository](https://github.com/minoli-g/squaredle-solver/fork) into your account, or create a new repository and push these files to it.
+  2. **Open the repository settings.** On GitHub, go to your repository and click **Settings**.
+  3. **Open the Pages section.** In the left sidebar, click **Pages** (under "Code and automation").
+  4. **Choose the source.** Under **Build and deployment** → **Source**, select **Deploy from a branch**. Then set the branch to `main` (or `master`, whichever your repo uses) and the folder to `/ (root)`, since `index.html` lives at the top level of the project. Click **Save**.
+  5. **Wait for the deploy.** GitHub will build and publish the site — this usually takes a minute or two. Refresh the Pages settings screen until it shows a green message with your live URL.
+  6. **Visit your site.** Your copy will be available at:
+
+     ```
+     https://<your-username>.github.io/<your-repo-name>/
+     ```
+
+     For example, this project is published at https://minoli-g.github.io/squaredle-solver/.
+
+  Any time you push new commits to the branch you selected, GitHub Pages will automatically redeploy the updated site.
+
+
 ---
 
 This is a simple side project, and has room for improvement.
