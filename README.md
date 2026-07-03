@@ -67,6 +67,8 @@ hold any word consisting of English letters. And we can give each node a Boolean
 
   Because the entire solver runs client-side (just HTML and JavaScript, with no backend or build step), you can publish your own copy for free using [GitHub Pages](https://pages.github.com/). Once published, the site is available to you (and anyone with the link) at a `github.io` URL.
 
+  This repository includes an empty [`.nojekyll`](https://docs.github.com/en/pages/getting-started-with-github-pages/about-github-pages#static-site-generators) file at its root. It tells GitHub Pages to serve the files exactly as they are instead of running them through the default Jekyll build. Without it, GitHub Pages tries to build the site with Jekyll, which can leave the deploy stuck on "Your GitHub Pages site is currently being built" so that no live URL ever appears and the site returns a 404. Keep this file in place.
+
   1. **Get the code into your own repository.** Either [fork this repository](https://github.com/minoli-g/squaredle-solver/fork) into your account, or create a new repository and push these files to it.
   2. **Open the repository settings.** On GitHub, go to your repository and click **Settings**.
   3. **Open the Pages section.** In the left sidebar, click **Pages** (under "Code and automation").
@@ -81,6 +83,8 @@ hold any word consisting of English letters. And we can give each node a Boolean
      For example, this project is published at https://minoli-g.github.io/squaredle-solver/.
 
   Any time you push new commits to the branch you selected, GitHub Pages will automatically redeploy the updated site.
+
+  **Troubleshooting:** If the Pages settings screen stays on "Your GitHub Pages site is currently being built" and no live URL link ever shows up (and visiting the URL returns a 404), the Jekyll build is stalling. Make sure the `.nojekyll` file described above is present in the root of the branch you are deploying, then push again to trigger a fresh deploy.
 
 
 ---
